@@ -1,0 +1,8 @@
+{
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "name": "Copy of Lumina Scribe",
+  "description": "A beautiful, distraction-free writing app for diaries and stories, featuring elegant handwriting fonts, customizable backgrounds, and AI-powered creative assistance."
+}
